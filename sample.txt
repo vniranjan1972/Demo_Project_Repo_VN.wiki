@@ -1,0 +1,3 @@
+# Sample wiki page
+
+This is a page for storing all story items
