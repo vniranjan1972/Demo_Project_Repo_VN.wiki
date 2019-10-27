@@ -2,7 +2,7 @@
 
 This wiki will have all of our project requirements
 
-* Account creation
+* New Account creation
 * Login page
 * New order page with checkout
 * Logout page
